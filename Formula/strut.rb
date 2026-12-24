@@ -5,20 +5,20 @@
 class Strut < Formula
   desc "Developer CLI for orchestrating containerized deployments"
   homepage "https://docs.strut.foo"
-  version "0.2.10"
+  version "0.2.11"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://brew.strut.foo/strut/v0.2.10/strut_0.2.10_darwin_amd64.tar.gz"
-      sha256 "5a984dc742523ea48f3da718ecad294a93f8d6efc2b05df70cc2091ab67d6933"
+      url "https://brew.strut.foo/strut/v0.2.11/strut_0.2.11_darwin_amd64.tar.gz"
+      sha256 "399dc1df32bbf79b774aa7aa5c21e9a577f032417689f42ad195e49ea22cb902"
 
       define_method(:install) do
         bin.install "strut"
       end
     end
     if Hardware::CPU.arm?
-      url "https://brew.strut.foo/strut/v0.2.10/strut_0.2.10_darwin_arm64.tar.gz"
-      sha256 "40a4d70338b9aaff7780a6344d2e1d2377b7d5dac1851ca3e0ea283458862ab3"
+      url "https://brew.strut.foo/strut/v0.2.11/strut_0.2.11_darwin_arm64.tar.gz"
+      sha256 "82c91d5a6fd4a0a50fe1bc420d2bf79fb59c212b2cc8619767365e3c2a54dd72"
 
       define_method(:install) do
         bin.install "strut"
@@ -28,15 +28,15 @@ class Strut < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://brew.strut.foo/strut/v0.2.10/strut_0.2.10_linux_amd64.tar.gz"
-      sha256 "95ee5f3c2f5fedab09ae4c9528b71af39a5a6b12094a9c95286c1aad7b97c139"
+      url "https://brew.strut.foo/strut/v0.2.11/strut_0.2.11_linux_amd64.tar.gz"
+      sha256 "bd699e60e91d3a1dc83e30f559001b78187e785c13585fadf332a14ca9ea5a1a"
       define_method(:install) do
         bin.install "strut"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://brew.strut.foo/strut/v0.2.10/strut_0.2.10_linux_arm64.tar.gz"
-      sha256 "1b05ea718b4b2383466c297918f6e1622d3cd16265021b5efb2561bff826b193"
+      url "https://brew.strut.foo/strut/v0.2.11/strut_0.2.11_linux_arm64.tar.gz"
+      sha256 "dad821661e579841f4d770ea644800aa435aad3277ea362d7b86060232a6ceac"
       define_method(:install) do
         bin.install "strut"
       end
